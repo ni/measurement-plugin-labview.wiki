@@ -17,7 +17,9 @@ Git tags for pre-releases and releases are version numbers in the form `v1.2.0.2
 
 ## Publishing
 
-This GitHub repository has an mostly manual workflow for publishing a release with its packages. 
+This GitHub repository has a mostly manual workflow for publishing a release with its packages. 
+
+### Creating a new release on GitHub
 
 This publishing workflow is initiated by manually creating a new release in the GitHub web UI:
 - On the releases page, click **Draft a new release**.
@@ -34,6 +36,18 @@ This publishing workflow is initiated by manually creating a new release in the 
   - Add the appropriate version of ni_lib_labview_grpc_library-x.x.x.x.vip and ni_lib_labview_grpc_server-x.x.x.x.vip to the assets.
   - Zip up the [Example Measurements](https://github.com/ni/measurementlink-labview/tree/main/Source/Example%20Measurements) directory contents and add it to the assets as 'measurementlink-labview-examples-<version tag>.zip'.
 - Once the versions, assets, and release notes are ready, click **Publish release**.
+
+### Publishing packages to vipm.io
+
+This publishing workflow is a manual process initiated on the vipm.io website.  Using an account that claims ownership of said packages.  Currently these packages are owned by Kiran Sreekantham.
+
+- https://www.vipm.io/package/ni_lib_labview_grpc_servicer/
+- https://www.vipm.io/package/ni_lib_labview_grpc_library/
+- https://www.vipm.io/package/ni_protobuf_types/
+- https://www.vipm.io/package/ni_measurementlink_service/
+- https://www.vipm.io/package/ni_measurementlink_generator/
+
+Visit each link and click "Upload New Release".  Follow instructions.
 
 ## Cherry-Picking
 
