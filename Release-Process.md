@@ -21,6 +21,14 @@ This GitHub repository has a mostly manual workflow for publishing a release wit
 
 ### Creating a new release on GitHub
 
+#### Prerequisites
+- You need to have these drivers installed to build the packages. You should use the previous quarterly release.
+  - NI-DCPower
+  - NI-FGEN
+  - NI-DMM
+  - NI-Scope
+  - NI-Digital
+
 This publishing workflow is initiated by manually creating a new release in the GitHub web UI:
 - On the releases page, click **Draft a new release**.
 - Create a tag for the new release, based on the desired version number.
