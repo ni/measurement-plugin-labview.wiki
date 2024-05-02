@@ -39,7 +39,7 @@ This publishing workflow is initiated by manually creating a new release in the 
 - Click **Generate release notes** and edit the generated release notes for brevity and style.
 - Click **Save draft**. Consider sharing the link to the draft release with the other repo maintainers.
 - Add packages and assets to the release.
-  - Build `Build Specs/MeasurementLink Generator.vipb and MeasurementLink Service.vipb` locally and add the built .vip files to the assets (ni_measurementlink_generator-<version tag>.vip and ni_measurementlink_service-<version tag>.vip).
+  - Build `Build Specs/MeasurementLink Generator.vipb, MeasurementLink Service.vipb, MeasurementLink Examples.vipb, and MeasurementLink.vipb` locally and add the built .vip files to the assets (ni_measurementlink_generator-<version tag>.vip and ni_measurementlink_service-<version tag>.vip).
   - Add the appropriate version of ni_protobuf_types-x.x.x.x.vip to the assets.
   - Add the appropriate version of ni_lib_labview_grpc_library-x.x.x.x.vip and ni_lib_labview_grpc_server-x.x.x.x.vip to the assets.
   - Zip up the [Example Measurements](https://github.com/ni/measurementlink-labview/tree/main/Source/Example%20Measurements) directory contents and add it to the assets as 'measurementlink-labview-examples-<version tag>.zip'.
