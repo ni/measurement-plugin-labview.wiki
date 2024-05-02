@@ -8,8 +8,8 @@ During finalization, we create a release branch (e.g. `releases/1.2`) in order t
 
 - This project uses semantic versioning. Compatibility breakage should be rare and should be accompanied by incrementing the major version.
   - This does not apply to examples or code that ships with the examples.
-- After creating a new release branch, update `Build Specs/MeasurementLink Generator.vipb and MeasurementLink Service.vipb` in the `main` branch to have the next pre-release version number. For example, after creating `releases/1.2`, update the build specs to specify `version = "1.3.0.1"`. This reduces confusion about which branch is which.
-- It is also necessary to manually update the version in `Build Specs/MeasurementLink Generator.vipb and MeasurementLink Service.vipb` before publishing each pre-release or release.
+- After creating a new release branch, update `Build Specs/MeasurementLink Generator.vipb, MeasurementLink Service.vipb, MeasurementLink Examples.vipb, and MeasurementLink.vipb` in the `main` branch to have the next pre-release version number. For example, after creating `releases/1.2`, update the build specs to specify `version = "1.3.0.1"`. This reduces confusion about which branch is which.
+- It is also necessary to manually update the version in `Build Specs/MeasurementLink Generator.vipb, MeasurementLink Service.vipb, MeasurementLink Examples.vipb, and MeasurementLink.vipb` before publishing each pre-release or release.
 
 ## Tagging
 
