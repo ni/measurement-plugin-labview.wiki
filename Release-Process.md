@@ -28,6 +28,7 @@ This GitHub repository has a mostly manual workflow for publishing a release wit
   - NI-DMM
   - NI-Scope
   - NI-Digital
+  - NI-VISA
 
 This publishing workflow is initiated by manually creating a new release in the GitHub web UI:
 - On the releases page, click **Draft a new release**.
