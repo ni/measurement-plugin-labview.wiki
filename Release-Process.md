@@ -40,7 +40,11 @@ This publishing workflow is initiated by manually creating a new release in the 
 - Click **Generate release notes** and edit the generated release notes for brevity and style.
 - Click **Save draft**. Consider sharing the link to the draft release with the other repo maintainers.
 - Add packages and assets to the release.
-  - Build `Build Specs/MeasurementLink Generator.vipb, MeasurementLink Service.vipb, MeasurementLink Examples.vipb, and MeasurementLink.vipb` locally and add the built .vip files to the assets (ni_measurementlink_generator-<version tag>.vip and ni_measurementlink_service-<version tag>.vip).
+  - Build `Build Specs/MeasurementLink Service.vipb, MeasurementLink Generator.vipb, MeasurementLink Examples.vipb, and MeasurementLink.vipb` locally and add the built .vip files to the assets (ni_measurementlink_generator-<version tag>.vip and ni_measurementlink_service-<version tag>.vip etc).
+    - Build these .vipb files with 'LabVIEW 2021' selected in VI Package Manager
+    - Build `MeasurementLink Service.vipb` first. Install it into your LabVIEW 2021 instance after building. This is needed for building the generator package.
+    - Also ensure the correct version of `NI gRPC Types` (ni_protobuf_types-1.x.x.x.vip) is installed.
+    - Build `MeasurementLink Generator.vipb, MeasurementLink Examples.vipb, and MeasurementLink.vipb next. You don't need to install these after building.
   - Add the appropriate version of ni_protobuf_types-x.x.x.x.vip to the assets.
   - Add the appropriate version of ni_lib_labview_grpc_library-x.x.x.x.vip and ni_lib_labview_grpc_server-x.x.x.x.vip to the assets.
   - Zip up the [Example Measurements](https://github.com/ni/measurementlink-labview/tree/main/Source/Example%20Measurements) directory contents and add it to the assets as 'measurementlink-labview-examples-<version tag>.zip'.
