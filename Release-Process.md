@@ -47,7 +47,6 @@ This publishing workflow is initiated by manually creating a new release in the 
     - Build `MeasurementLink Generator.vipb, MeasurementLink Examples.vipb, and MeasurementLink.vipb next. You don't need to install these after building.
   - Add the appropriate version of ni_protobuf_types-x.x.x.x.vip to the assets.
   - Add the appropriate version of ni_lib_labview_grpc_library-x.x.x.x.vip and ni_lib_labview_grpc_server-x.x.x.x.vip to the assets.
-  - Zip up the [Example Measurements](https://github.com/ni/measurementlink-labview/tree/main/Source/Example%20Measurements) directory contents and add it to the assets as 'measurementlink-labview-examples-<version tag>.zip'.
 - Once the versions, assets, and release notes are ready, click **Publish release**.
 
 ### Publishing packages to vipm.io
