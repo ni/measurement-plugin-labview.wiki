@@ -56,8 +56,10 @@ This publishing workflow is a manual process initiated on the vipm.io website.  
 - https://www.vipm.io/package/ni_lib_labview_grpc_servicer/
 - https://www.vipm.io/package/ni_lib_labview_grpc_library/
 - https://www.vipm.io/package/ni_protobuf_types/
-- https://www.vipm.io/package/ni_measurementlink_service/
-- https://www.vipm.io/package/ni_measurementlink_generator/
+- https://www.vipm.io/package/ni_measurement_plugin_sdk/
+- https://www.vipm.io/package/ni_measurement_plugin_sdk_service/
+- https://www.vipm.io/package/ni_measurement_plugin_sdk_generator/
+- https://www.vipm.io/package/ni_measurement_plugin_sdk_examples/
 
 Visit each link and click "Upload New Release".  Follow instructions.
 
