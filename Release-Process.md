@@ -44,7 +44,7 @@ This publishing workflow is initiated by manually creating a new release in the 
     - Build these .vipb files with 'LabVIEW 2021' selected in VI Package Manager
     - Build `MeasurementLink Service.vipb` first. Install it into your LabVIEW 2021 instance after building. This is needed for building the generator package.
     - Also ensure the correct version of `NI gRPC Types` (ni_protobuf_types-1.x.x.x.vip) is installed.
-    - Build `MeasurementLink Generator.vipb, MeasurementLink Examples.vipb, and MeasurementLink.vipb next. You don't need to install these after building.
+    - Build `MeasurementLink Generator.vipb`, `MeasurementLink Examples.vipb`, and `MeasurementLink.vipb` next. You don't need to install these after building.
   - Add the appropriate version of ni_protobuf_types-x.x.x.x.vip to the assets.
   - Add the appropriate version of ni_lib_labview_grpc_library-x.x.x.x.vip and ni_lib_labview_grpc_server-x.x.x.x.vip to the assets.
 - Once the versions, assets, and release notes are ready, click **Publish release**.
