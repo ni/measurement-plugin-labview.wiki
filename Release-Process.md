@@ -8,8 +8,8 @@ During finalization, we create a release branch (e.g. `releases/1.2`) in order t
 
 - This project uses semantic versioning. Compatibility breakage should be rare and should be accompanied by incrementing the major version.
   - This does not apply to examples or code that ships with the examples.
-- After creating a new release branch, update `Build Specs/MeasurementLink Generator.vipb, MeasurementLink Service.vipb, MeasurementLink Examples.vipb, and MeasurementLink.vipb` in the `main` branch to have the next pre-release version number. For example, after creating `releases/1.2`, update the build specs to specify `version = "1.3.0.1"`. This reduces confusion about which branch is which.
-- It is also necessary to manually update the version in `Build Specs/MeasurementLink Generator.vipb, MeasurementLink Service.vipb, MeasurementLink Examples.vipb, and MeasurementLink.vipb` before publishing each pre-release or release.
+- After creating a new release branch, update `Build Specs/Measurement Plug-In SDK Generator.vipb, Measurement Plug-In SDK Service.vipb, Measurement Plug-In SDK Examples.vipb, and Measurement Plug-In SDK.vipb` in the `main` branch to have the next pre-release version number. For example, after creating `releases/1.2`, update the build specs to specify `version = "1.3.0.1"`. This reduces confusion about which branch is which.
+- It is also necessary to manually update the version in `Build Specs/Measurement Plug-In SDK Generator.vipb, Measurement Plug-In SDK Service.vipb, Measurement Plug-In SDK Examples.vipb, and Measurement Plug-In SDK.vipb` before publishing each pre-release or release.
 
 ## Tagging
 
@@ -40,11 +40,12 @@ This publishing workflow is initiated by manually creating a new release in the 
 - Click **Generate release notes** and edit the generated release notes for brevity and style.
 - Click **Save draft**. Consider sharing the link to the draft release with the other repo maintainers.
 - Add packages and assets to the release.
-  - Build `Build Specs/MeasurementLink Service.vipb, MeasurementLink Generator.vipb, MeasurementLink Examples.vipb, and MeasurementLink.vipb` locally and add the built .vip files to the assets (ni_measurementlink_generator-<version tag>.vip and ni_measurementlink_service-<version tag>.vip etc).
+  - Build `Build Specs/Measurement Plug-In SDK Service.vipb, Measurement Plug-In SDK Generator.vipb, Measurement Plug-In SDK Examples.vipb, and Measurement Plug-In SDK.vipb` locally and add the built .vip files to the assets (ni_Measurement Plug-In SDK_generator-<version tag>.vip and ni_Measurement Plug-In SDK_service-<version tag>.vip etc).
+    - NOTE: These can take several minutes to build, especially the `Measurement Plug-In SDK Service.vipb`
     - Build these .vipb files with 'LabVIEW 2021' selected in VI Package Manager
-    - Build `MeasurementLink Service.vipb` first. Install it into your LabVIEW 2021 instance after building. This is needed for building the generator package.
+    - Build `Measurement Plug-In SDK Service.vipb` first. Install it into your LabVIEW 2021 instance after building. This is needed for building the generator package.
     - Also ensure the correct version of `NI gRPC Types` (ni_protobuf_types-1.x.x.x.vip) is installed.
-    - Build `MeasurementLink Generator.vipb`, `MeasurementLink Examples.vipb`, and `MeasurementLink.vipb` next. You don't need to install these after building.
+    - Build `Measurement Plug-In SDK Generator.vipb`, `Measurement Plug-In SDK Examples.vipb`, and `Measurement Plug-In SDK.vipb` next. You don't need to install these after building.
   - Add the appropriate version of ni_protobuf_types-x.x.x.x.vip to the assets.
   - Add the appropriate version of ni_lib_labview_grpc_library-x.x.x.x.vip and ni_lib_labview_grpc_server-x.x.x.x.vip to the assets.
 - Once the versions, assets, and release notes are ready, click **Publish release**.
