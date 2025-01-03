@@ -8,8 +8,9 @@ During finalization, we create a release branch (e.g. `releases/1.2`) in order t
 
 - This project uses semantic versioning. Compatibility breakage should be rare and should be accompanied by incrementing the major version.
   - This does not apply to examples or code that ships with the examples.
-- After creating a new release branch, update `Build Specs/Measurement Plug-In SDK Generator.vipb, Measurement Plug-In SDK Service.vipb, Measurement Plug-In SDK Examples.vipb, and Measurement Plug-In SDK.vipb` in the `main` branch to have the next pre-release version number. For example, after creating `releases/1.2`, update the build specs to specify `version = "1.3.0.1"`. This reduces confusion about which branch is which.
-- It is also necessary to manually update the version in `Build Specs/Measurement Plug-In SDK Generator.vipb, Measurement Plug-In SDK Service.vipb, Measurement Plug-In SDK Examples.vipb, and Measurement Plug-In SDK.vipb` before publishing each pre-release or release.
+- After creating a new release branch, update `Build Specs/Measurement Plug-In SDK Generator.vipb, Measurement Plug-In SDK Service.vipb, Measurement Plug-In SDK Examples.vipb, and Measurement Plug-In SDK.vipb` in the `main` branch to have the next pre-release version number. For example, after creating `releases/1.2`, update the build specs to specify `version = "1.3.0.1"`. This reduces confusion about which branch is which and prevents packages with the same version being built from different branches.
+- With this version in main, when the next release branch is created, it will likely already have the correct version. If you then create the `releases/1.3` branch, for example, the .vipb versions will already be '1.3.0.1' and be ready to make the release.
+- The versions in the release branch should match the versions of the packages in the branch at the time of release. So if you want to make a subsequent release with `1.3.0.2`, you should first bump the package version numbers to `1.3.0.2`, submit that PR to the `releases\1.3` branch and then build the VI packages from the branch.
 
 ## Tagging
 
