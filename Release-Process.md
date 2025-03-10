@@ -53,7 +53,7 @@ This publishing workflow is initiated by manually creating a new release in the 
 
 ### Publishing packages to vipm.io
 
-This publishing workflow is a manual process initiated on the vipm.io website.  Using an account that claims ownership of said packages.  Currently these packages are owned by Kiran Sreekantham.
+This publishing workflow is a manual process initiated on the vipm.io website.  Using an account that claims ownership of said packages.  Currently these packages are owned by Avi Goel.
 
 - https://www.vipm.io/package/ni_lib_labview_grpc_servicer/
 - https://www.vipm.io/package/ni_lib_labview_grpc_library/
