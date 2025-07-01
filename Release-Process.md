@@ -44,6 +44,7 @@ This publishing workflow is initiated by manually creating a new release in the 
   - Build `Build Specs/Measurement Plug-In SDK Service.vipb, Measurement Plug-In SDK Generator.vipb, Measurement Plug-In SDK Examples.vipb, and Measurement Plug-In SDK.vipb` locally and add the built .vip files to the assets (ni_Measurement Plug-In SDK_generator-<version tag>.vip and ni_Measurement Plug-In SDK_service-<version tag>.vip etc).
     - NOTE: These can take several minutes to build, especially the `Measurement Plug-In SDK Service.vipb`
     - Build these .vipb files with 'LabVIEW 2021' selected in VI Package Manager
+    - You need to have these two VI Packages installed from JDP Science: `JDP Science Common Utilities` and `JSONtext`
     - Build `Measurement Plug-In SDK Service.vipb` first. Install it into your LabVIEW 2021 instance after building. This is needed for building the generator package.
     - Also ensure the correct version of `NI gRPC Types` (ni_protobuf_types-1.x.x.x.vip) is installed.
     - Build `Measurement Plug-In SDK Generator.vipb`, `Measurement Plug-In SDK Examples.vipb`, and `Measurement Plug-In SDK.vipb` next. You don't need to install these after building.
