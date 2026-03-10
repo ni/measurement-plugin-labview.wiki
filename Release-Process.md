@@ -41,6 +41,8 @@ This publishing workflow is initiated by manually creating a new release in the 
 - Click **Generate release notes** and edit the generated release notes for brevity and style.
 - Click **Save draft**. Consider sharing the link to the draft release with the other repo maintainers.
 - Add packages and assets to the release.
+  - Ensure this checkbox is unchecked in Tools >> Options in VI Package Manager. This causes a problem where the examples get installed to the wrong location. This defaults to off in the latest version of VIPM.
+<img width="679" height="551" alt="image" src="https://github.com/user-attachments/assets/873fdfd1-a1ee-42ef-8db0-81011ae95fa0" />
   - Build `Build Specs/Measurement Plug-In SDK Service.vipb, Measurement Plug-In SDK Generator.vipb, Measurement Plug-In SDK Examples.vipb, and Measurement Plug-In SDK.vipb` locally and add the built .vip files to the assets (ni_Measurement Plug-In SDK_generator-<version tag>.vip and ni_Measurement Plug-In SDK_service-<version tag>.vip etc).
     - NOTE: These can take several minutes to build, especially the `Measurement Plug-In SDK Service.vipb`
     - Build these .vipb files with 'LabVIEW 2021' selected in VI Package Manager
